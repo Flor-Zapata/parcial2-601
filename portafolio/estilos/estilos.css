@@ -1,0 +1,124 @@
+	*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+
+header{
+	width: 100%;
+	height: 400px;
+background: url("../img/serie.jpg");
+background-color:  skyblue;
+background-repeat: no repeat;
+background-size: cover;
+background-position: center center;
+
+}; 
+
+main{
+	width: 100%;
+	padding: 20px;
+	background: white;
+	text-align: center;
+}
+
+main .foto{
+	width: 150px;
+	height: 150px;
+	background: gray ;
+	border-radius: 100%;
+	margin:-75px auto 15px auto ;
+	border: 3px solid white;
+	overflow: hidden;
+}
+
+
+/*En este espacio pondremos la
+ foto dentro de la caja*/
+
+
+ main .foto img{
+ 	width:100% ;
+ 	border-radius: 100%;
+ 	object-fit: cover;
+
+ }
+
+main .texto h3{
+	margin:0 0 10px;
+	font-size: 22px;
+	text-align: center !important;
+}
+
+main .texto p{
+	line-height: 25px;
+	text-align: center;
+}
+
+footer{
+background: #212529;
+padding: 35px;
+text-align: center;
+color: white;
+}
+
+footer .rs a{
+	color: #dee2e6;
+	text-decoration: none;
+	font-size: 25px;
+	margin: 10px 15px;
+	display: inline-block;
+}
+
+footer .rs a:hover{
+	color: white;
+	font-size: 30px;
+	transition: 0.5s;
+}
+
+
+.contenedor{
+	width: 100%;
+	margin: 0 auto;
+	padding: 40px 30px 40px;
+	border-radius: 30px ;
+	background: white;
+}
+
+.botones-practicas{
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.boton{
+    min-width: 120px;
+    height: 60px;
+    padding: 0 20px;
+    display: flex;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.boton:hover{
+    transform: scale(1.1);
+    opacity: 0.9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.p6{ background: mediumaquamarine; }
+.p7{ background: mediumblue; }
+.p8{ background: mediumslateblue; }
+.p9{ background: mediumvioletred; }
+.netflix{ background: mediumturquoise; 
+}
